@@ -11,7 +11,7 @@ export default function DetailButtonComponenet({
     <div>
       <ButtonComponent
         onClick={() => {
-          setOpen(true);
+          setOpen(false);
           setSortMode("");
         }}
       >
